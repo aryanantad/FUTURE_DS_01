@@ -32,7 +32,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab.
 
 ## Dashboard
 
-![Business Sales Performance Dashboard](FINAL_BUSINESS_SALES_DASHBOARD.png)
+![Business Sales Performance Dashboard](FINAL_BUSINESS_SALES_DASHBOARD (1).png)
 
 ## Author
 
